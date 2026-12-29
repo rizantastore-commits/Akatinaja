@@ -1,0 +1,123 @@
+/* Low-poly halus untuk beranda dan dasbor. Halaman undangan (html.undg) tidak ikut */
+html:not(.undg){--a:#26070e;--b:#4c101d;--g:#d8bd8a;--t:#f6ede6;--garis:#d8bd8a38}
+html:not(.undg) body{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='500'%3E%3Cg fill='%23fff'%3E%3Cpath opacity='.022' d='M0 0L260 80 90 260zM600 0L400 210 600 300zM260 80L400 210 250 330z'/%3E%3Cpath opacity='.012' d='M260 80L600 0 400 210zM90 260L250 330 0 500zM400 210L600 300 450 430z'/%3E%3C/g%3E%3C/svg%3E"),radial-gradient(ellipse at 50% 0,var(--b),var(--a) 75%) fixed var(--a)}
+html:not(.undg) .s{font-family:"Cormorant Garamond",serif;font-weight:700}
+html:not(.undg) :is(button,.btn){position:relative;overflow:hidden;justify-content:center;border-radius:8px;border:1px solid #e9d3a6;background:linear-gradient(160deg,#e6cf9f 0 50%,#d8bd8a 50%);color:#33080f;letter-spacing:.2px;transition:transform .18s,box-shadow .25s,filter .25s}
+html:not(.undg) :is(button,.btn).o{background:#ffffff08;border-color:var(--garis);color:var(--t)}
+html:not(.undg) :is(button,.btn):hover{transform:translateY(-1px);box-shadow:0 8px 20px #0005;filter:brightness(1.08)}
+html:not(.undg) :is(button,.btn):active{transform:scale(.96);box-shadow:none}
+html:not(.undg) :is(button,.btn):focus-visible,html:not(.undg) .box:is(button):focus-visible{outline:2px solid #fff;outline-offset:2px}
+.riak{position:absolute;border-radius:50%;background:#fff6;transform:scale(0);animation:riak .55s ease-out forwards;pointer-events:none}
+@keyframes riak{to{transform:scale(1);opacity:0}}
+html:not(.undg) :is(input,select,textarea){border-radius:8px;border-color:var(--garis);transition:border-color .2s,box-shadow .2s}
+html:not(.undg) :is(input,select,textarea):focus{outline:0;border-color:var(--g);box-shadow:0 0 0 3px #d8bd8a30}
+html:not(.undg) .box{border:1px solid var(--garis);border-radius:14px;background:linear-gradient(152deg,#ffffff0d 0 38%,#ffffff05 38% 68%,#0000001f 68%),#00000026;box-shadow:0 14px 34px #0003}
+.mawar{width:170px;filter:drop-shadow(0 10px 18px #0006)}
+header{padding:20px 0 48px}header h1{font-size:clamp(42px,9vw,68px)}
+.paket{padding-top:0!important;overflow:hidden}
+.kepala{margin:0 -20px 16px;padding:24px 10px;border-bottom:1px solid var(--garis)}
+.k0{background:linear-gradient(150deg,#6e4a24 0 50%,#62401e 50%)}
+.k1{background:linear-gradient(150deg,#652448 0 50%,#591d3f 50%)}
+.k2{background:linear-gradient(150deg,#8a2c36 0 50%,#7c2530 50%)}
+.paket b{font:700 36px "Cormorant Garamond",serif;color:var(--g)}
+.paket ul{list-style:none;margin:10px 0 18px}.paket li{padding:7px 0;border-bottom:1px solid var(--garis)}
+.no{display:inline-grid;place-items:center;width:42px;height:42px;font:700 20px "Cormorant Garamond",serif;font-style:normal;color:var(--g);border:1px solid var(--g);border-radius:50%;margin-bottom:8px}
+.sapa{display:flex;align-items:center;flex-wrap:wrap;gap:20px;padding:26px!important}
+.sapa>div{flex:1;min-width:200px}.sapa h2{font-size:34px}.sapa p{margin-bottom:12px;opacity:.8}.sapa .mawar{width:88px;flex:none}
+.daftar{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.kartu{transition:transform .25s,border-color .25s}.kartu:hover{transform:translateY(-3px);border-color:#d8bd8a80!important}
+.kartu .atas{display:flex;gap:14px;align-items:center;margin-bottom:14px}
+.thumb{width:96px;height:124px;flex:none;display:grid;place-items:center;overflow:hidden;background:#0003;border:1px solid var(--g);border-radius:48px 48px 8px 8px}
+.thumb img{width:100%;height:100%;object-fit:cover}.thumb .mawar{width:72px}
+.chip{display:inline-block;margin-top:6px;padding:2px 12px;font-size:13px;border:1px solid var(--g);color:var(--g);border-radius:99px}
+.kartu .aksi{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px}
+summary{cursor:pointer;font:700 22px "Cormorant Garamond",serif;color:var(--g)}details[open] summary{margin-bottom:14px}
+.adm ol{padding-left:20px;margin:8px 0}.besar{width:100%;justify-content:center;font-size:16px}.adm [hidden]{display:none!important}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;padding:10px 0 14px;position:sticky;top:0;z-index:3;background:var(--a)}
+.angka{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin-bottom:14px}
+.angka .box{margin:0;padding:16px 18px}
+.angka b{display:block;font:700 40px/1.1 "Cormorant Garamond",serif;color:var(--g);font-variant-numeric:lining-nums}
+.duo{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:14px;margin-bottom:14px}.duo .box{margin:0}
+.baris{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid var(--garis)}.baris small{opacity:.7;text-align:right}
+.bar{height:8px;border-radius:9px;background:#0005;overflow:hidden;margin:5px 0 12px}
+.bar i{display:block;height:100%;background:var(--g);animation:isi 1s ease-out}@keyframes isi{from{width:0}}
+.adm h3{font-size:22px;margin-bottom:8px}.adm .box{margin-bottom:14px}
+[data-isi]{animation:naik .35s ease-out}@keyframes naik{from{opacity:0;transform:translateY(8px)}}
+.item{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid var(--garis)}
+.item small{display:block;opacity:.75}.item>div:last-child{display:flex;flex-wrap:wrap;gap:6px}
+.item input{width:150px;margin:0}.item button{padding:8px 14px}
+body:has(.adm) .petal{display:none}
+.toast{position:fixed;left:50%;bottom:24px;translate:-50%;z-index:20;max-width:90vw;padding:12px 20px;border-radius:10px;background:#f6ecd9;color:#33080f;box-shadow:0 12px 30px #0007;animation:naik .3s}
+/* Banner */
+.banner{position:relative;aspect-ratio:8/3;border-radius:12px;overflow:hidden;margin-bottom:14px;border:1px solid #ffffff1a;background:#0003}
+.banner img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:0;scale:1.06;transition:opacity 1s,scale 5s}
+.banner img.aktif{opacity:1;scale:1}
+/* Dasbor profesional */
+html:not(.undg) body:has(.adm){background:#171215}
+body:has(.adm) nav{max-width:1120px;border-bottom:1px solid #ffffff14}
+.adm{max-width:1120px}.adm h2,.adm h3,.adm summary,.adm .s{font-family:Jost,sans-serif;font-weight:600}
+.adm h2{font-size:22px}.adm h3{font-size:16px}.adm{font-size:15px}
+html:not(.undg) .adm .box{background:#221b1f;border-color:#ffffff14;border-radius:10px;box-shadow:none}
+.adm .angka b{font:600 30px Jost,sans-serif;color:#f6ede6}.adm .angka .box{border-left:3px solid var(--g)}
+.adm .tabs{background:#171215}
+@media(min-width:860px){
+ .adm:has(>.tabs){display:grid;grid-template-columns:200px minmax(0,1fr);column-gap:22px;align-content:start}
+ .adm:has(>.tabs)>*{grid-column:2}
+ .adm>.tabs{grid-column:1;grid-row:1/span 12;flex-direction:column;flex-wrap:nowrap;align-self:start;top:12px;padding:0}
+ html:not(.undg) .adm>.tabs button{justify-content:flex-start}
+ html:not(.undg) .adm>.tabs button.o{border-color:transparent;background:none}
+}
+/* Beranda */
+/* Bar bawah */
+.menu{position:fixed;left:0;right:0;bottom:0;margin:auto;transform:none;max-width:430px;display:flex;gap:0;z-index:4;padding:6px 8px calc(6px + env(safe-area-inset-bottom,0px));background:#1a0d0ff5;border:0;border-top:1px solid #d8bd8a55;border-radius:18px 18px 0 0;box-shadow:0 -8px 24px #0006}
+html .menu button{flex:1;display:flex;flex-direction:column;align-items:center;gap:3px;padding:7px 2px;background:none;border:0;box-shadow:none;border-radius:10px;font-size:11px;color:#e6c27a}
+html .menu button:active{background:#e6c27a26}
+/* Pratinjau undangan seukuran HP */
+.undg .inv{max-width:430px;margin:auto;padding-bottom:84px}
+.undg .inv .putar{position:fixed;bottom:84px;right:max(12px,calc(50% - 203px))}
+@media(min-width:700px){
+ html.undg body{background:#120c0e}
+ .undg .inv{box-shadow:0 0 0 8px #000,0 0 0 9px #d8bd8a55}
+ .undg .cover{left:calc(50% - 215px);right:calc(50% - 215px)}
+ .undg .ranting{width:130px}.undg .r-ki{left:calc(50% - 215px)}.undg .r-ka{right:calc(50% - 215px)}
+}
+/* Tampilan HP */
+.duo,.daftar,.adm .grid{grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr))}
+.item>div:first-child,.baris>*{min-width:0;overflow-wrap:anywhere}
+@media(max-width:859px){
+ body:has(.adm){padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
+ .toast{bottom:92px;width:max-content}
+ body:has(.adm) nav{position:sticky;top:0;z-index:6;flex-wrap:nowrap;padding:10px 16px;background:#1a1114f2;border-bottom:1px solid #ffffff14}
+ body:has(.adm) nav h2{font-size:20px}
+ html:not(.undg) nav button{padding:8px 14px}
+ html:not(.undg) :is(button,.btn){min-height:44px}
+ html:not(.undg) :is(input,select,textarea){font-size:16px;min-height:46px}
+ .adm{padding:14px}.adm h2{font-size:20px}
+ .adm .box{padding:16px;border-radius:14px!important;margin-bottom:12px}
+ .duo,.daftar{gap:12px;margin-bottom:12px}.duo .box,.daftar .box{margin:0}
+ .sapa{gap:14px;flex-wrap:nowrap}.sapa .mawar{width:60px}.sapa>div{min-width:0}
+ .angka{grid-template-columns:1fr 1fr;gap:10px}.adm .angka .box{margin:0;padding:12px 14px;font-size:13px}
+ .adm>.tabs{position:fixed;inset:auto 0 0;z-index:8;display:flex;flex-wrap:nowrap;gap:0;margin:0;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));background:#1a0d0ffa;border-top:1px solid #d8bd8a55;border-radius:18px 18px 0 0;box-shadow:0 -8px 24px #0007;overflow:visible}
+ html:not(.undg) .adm>.tabs button{flex:1;min-width:0;flex-direction:column;gap:3px;padding:7px 2px;font-size:11px;border:0;box-shadow:none;background:#d8bd8a26;color:var(--g)}
+ html:not(.undg) .adm>.tabs button.o{background:none;color:#f6ede6a6}
+ .item{display:block;background:#221b1f;border:1px solid #ffffff14;border-radius:14px;padding:14px;margin-bottom:10px}
+ .item>div:last-child{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px}
+ .item input{grid-column:1/-1;width:100%}
+ .adm>.besar{position:sticky;bottom:12px;z-index:5;box-shadow:0 8px 24px #000a}
+}
+@media(max-width:699px){
+}
+/* Pemilih template */
+.pilihan{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;text-align:center}
+.pilihan small,.pilihan a{display:block;font-size:12px;color:var(--g)}
+html:not(.undg) button.pilih{display:grid;place-items:center;width:100%;aspect-ratio:9/16;padding:0;margin-bottom:6px;border:2px solid #ffffff1f;border-radius:14px;color:#f6ede6}
+html:not(.undg) button.pilih[aria-pressed=true]{border-color:var(--g);box-shadow:0 0 0 3px #d8bd8a66}
+.pilih img{width:100%;height:100%;object-fit:cover}.pilih span{padding:6px;font-size:13px}
+.pilih[aria-pressed=true]::after{content:"Dipilih";position:absolute;bottom:6px;padding:2px 10px;border-radius:99px;background:var(--g);color:#33080f;font-size:11px}
+/* Jendela kirim */
+.sheet{position:fixed;inset:0;z-index:15;display:flex;align-items:flex-end;justify-content:center;background:#000b}
+.sheet>div{width:100%;max-width:480px;max-height:92dvh;overflow:auto;padding:20px 18px calc(20px + env(safe-area-inset-bottom,0px));background:#221b1f;border-radius:20px 20px 0 0;animation:naik .25s ease-out}
+.sheet>div>button{width:100%;margin-top:8px}.gaya{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;margin-bottom:12px}
+html:not(.undg) .gaya button{padding:8px 4px}
+@media(min-width:700px){.sheet{align-items:center}.sheet>div{border-radius:16px}}
+

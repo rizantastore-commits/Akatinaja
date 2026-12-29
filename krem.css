@@ -1,0 +1,79 @@
+/* Tema krem emas low-poly. Semua aturan diawali html:not(.undg): template undangan tidak ikut */
+html:not(.undg){--a:#fbf1e2;--b:#fdf7ee;--t:#4a2a14;--g:#9a651f;--garis:#c8923f33;--coklat:#4a220b;--emas:#d9a755;--kartu:#fffaf2d9;--bayang:0 10px 26px #8a5a1c1f,inset 0 1px 0 #fff;
+--poli:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='600' height='500'%3E%3Cg fill='%23c8923f'%3E%3Cpath opacity='.07' d='M0 0L260 80 90 260zM600 0L400 210 600 300zM260 80L400 210 250 330z'/%3E%3Cpath opacity='.045' d='M260 80L600 0 400 210zM90 260L250 330 0 500zM400 210L600 300 450 430zM250 330L450 430 0 500z'/%3E%3C/g%3E%3C/svg%3E")}
+html:not(.undg) body,html:not(.undg) body:has(.adm),html:not(.undg) body:has(.beranda),html:not(.undg) body:has(.masuk){background:var(--poli) fixed,linear-gradient(160deg,#fdf8f0,#f8e9d2) fixed;color:var(--t)}
+html:not(.undg) .petal{display:none}
+html:not(.undg) :is(h1,h2,h3,summary){color:var(--coklat)}
+html:not(.undg) .logo{object-fit:contain;width:38px;height:34px}
+/* Tombol */
+html:not(.undg) :is(button,.btn),html:not(.undg) .beranda :is(button,.btn),html:not(.undg) .beranda :is(button,.btn).emas,html:not(.undg) .kartu-masuk button{border:1px solid #e8bd73;border-radius:12px;background:linear-gradient(160deg,#c48a3a 0 48%,#ad7429 48%);color:#fff;box-shadow:0 6px 14px #8a5a1c38}
+html:not(.undg) :is(button,.btn).o,html:not(.undg) .beranda button.garis{background:#fffaf2;border:1px solid #c8923f66;color:var(--coklat);box-shadow:none}
+html:not(.undg) :is(button,.btn):focus-visible{outline:2px solid var(--coklat)}
+/* Kartu dan isian */
+html:not(.undg) .box,html:not(.undg) .adm .box,html:not(.undg) .item,html:not(.undg) .beranda .papan{background:var(--poli),var(--kartu);border:1px solid #fff;border-radius:18px!important;box-shadow:var(--bayang);color:var(--t)}
+html:not(.undg) :is(input,select,textarea),html:not(.undg) .kartu-masuk input{background:#fff;color:var(--t);border:1px solid #c8923f55;border-radius:12px}
+html:not(.undg) .toast{background:var(--coklat);color:#fff}
+html:not(.undg) .sheet{background:#4a220b80}html:not(.undg) .sheet>div{background:#fdf6ea}
+html:not(.undg) .bar{background:#c8923f2b}
+/* Beranda */
+html:not(.undg) .beranda{--m:#8f5b1c;--d:#4a220b;--k:#fffaf2;--e:#b98232}
+html:not(.undg) .beranda nav{color:var(--coklat)}
+html:not(.undg) .beranda nav.padat{background:#fdf6eaf2;box-shadow:0 6px 18px #8a5a1c1f}
+html:not(.undg) .beranda .tautan button{color:var(--coklat);background:none;border:0;box-shadow:none}
+html:not(.undg) .hero,html:not(.undg) .beranda .gelap{color:var(--t);background:var(--poli),linear-gradient(135deg,#f8e6c8,#fdf5e8 55%,#f3ddb8)}
+html:not(.undg) .hero{clip-path:none}
+html:not(.undg) .hero h1{text-shadow:none}
+html:not(.undg) .pil{background:#fffaf2b3;color:var(--g)}
+html:not(.undg) .hero .cincin{position:absolute;inset:0;margin:auto;width:min(400px,80%);filter:drop-shadow(0 22px 18px #8a5a1c40);animation:apung 5s ease-in-out infinite alternate}
+html:not(.undg) .stiker{background:#fffaf2f2;box-shadow:var(--bayang)}
+html:not(.undg) .stiker svg.i,html:not(.undg) .harga li svg.i{color:var(--g)}
+html:not(.undg) .pita{background:linear-gradient(90deg,#a66f26,#c99241,#a66f26);color:#fff;border-color:#f0d29a}
+html:not(.undg) .pita span::after{background:#fff0d0}
+html:not(.undg) .kisi i,html:not(.undg) .alur li>i{background:linear-gradient(160deg,#d9a755 0 50%,#c48a3a 50%);color:#fff}
+html:not(.undg) .beranda .tpl .layar{border-color:#e3bd7e;background:linear-gradient(160deg,#8f5b1c,#4a220b)}
+html:not(.undg) .bln{background:#f4e3c5}html:not(.undg) .bln.dia{background:#fff}
+html:not(.undg) .beranda .gelap a:not(.btn){color:var(--g)}
+/* Masuk */
+html:not(.undg) .kartu-masuk{background:var(--poli),#fffaf2;box-shadow:0 24px 60px #8a5a1c33}
+html:not(.undg) .kartu-masuk>.logo{width:130px;height:110px}
+html:not(.undg) .kartu-masuk :is(h1,h2){color:var(--coklat)!important}
+html:not(.undg) .kartu-masuk a,html:not(.undg) .masuk .kembali{color:var(--coklat)}
+/* Dasbor */
+html:not(.undg) .adm :is(h2,h3,summary,.s){font-family:"Cormorant Garamond",serif;font-weight:700}
+html:not(.undg) .adm h3{font-size:21px}
+html:not(.undg) body:has(.adm) nav{border-color:var(--garis)}
+html:not(.undg) .adm .tabs{background:#fbf0df}
+html:not(.undg) .adm .sapa{display:flex;flex-direction:row-reverse;justify-content:space-between;padding:28px!important;background:var(--poli),linear-gradient(110deg,#fffaf2,#f5ddb4)}
+html:not(.undg) .sapa>div h2{font-size:clamp(28px,4vw,40px)}
+html:not(.undg) .sapa .cincin{width:min(260px,36%);flex:none;filter:drop-shadow(0 14px 12px #8a5a1c40)}
+html:not(.undg) .adm .angka b{color:var(--coklat);font:700 36px/1.1 "Cormorant Garamond",serif}
+html:not(.undg) .adm .angka .box{border-left:1px solid #fff}
+html:not(.undg) .angka svg.i{float:left;width:32px;height:32px;margin:8px 12px 8px 0;color:#c48a3a}
+html:not(.undg) .thumb{background:#f6e5c6;border-color:var(--emas)}html:not(.undg) .thumb .logo{width:72px;height:64px;margin:0}
+html:not(.undg) .pilihan small{color:var(--g)}
+.tema{display:block;color:inherit;text-decoration:none;min-width:0}.tema b{display:block;margin-top:6px}
+.rupa{display:grid;place-items:center;aspect-ratio:4/3;overflow:hidden;border-radius:12px;border:1px solid #e3bd7e}
+.rupa img{width:100%;height:100%;object-fit:cover}html:not(.undg) .rupa .logo{width:60%;height:70%;margin:0}
+html:not(.undg) .rupa.k0{background:#ecd5a9}html:not(.undg) .rupa.k1{background:#e6cbd0}html:not(.undg) .rupa.k2{background:#efc9b4}
+/* Bar bawah HP */
+html:not(.undg) .menu,html:not(.undg) .adm>.tabs{background:#fffaf2fa}
+html:not(.undg) .menu button,html:not(.undg) .beranda .menu button{background:none;border:0;box-shadow:none;color:var(--g)}
+@media(max-width:859px){
+ html:not(.undg) body:has(.adm) nav{background:#fdf6eaf2;border-color:var(--garis)}
+ html:not(.undg) .adm>.tabs{background:#fffaf2fa;border-color:var(--garis);box-shadow:0 -8px 24px #8a5a1c24}
+ html:not(.undg) .adm>.tabs button{background:linear-gradient(#c48a3a,#ad7429);color:#fff}
+ html:not(.undg) .adm>.tabs button.o{background:none;color:var(--g)}
+ html:not(.undg) .adm .sapa{flex-direction:column-reverse;align-items:center;text-align:center;padding:20px!important}
+ html:not(.undg) .sapa .cincin{width:180px}
+}
+@media(min-width:860px){
+ html:not(.undg) .adm>.tabs{background:var(--poli),#fffaf2b3;border:1px solid #fff;border-radius:20px;box-shadow:var(--bayang);padding:16px 12px}
+ html:not(.undg) .adm>.tabs::before{content:"AkatInAja.id";padding:108px 0 14px;text-align:center;font:700 24px "Cormorant Garamond",serif;color:var(--g);background:url(cincin.webp) center top/130px 100px no-repeat}
+ html:not(.undg) .adm>.tabs button{min-height:48px}
+ html:not(.undg) .adm>.tabs button.o{color:var(--coklat);background:none;border-color:transparent}
+}
+@media(min-width:760px){html:not(.undg) .hero .kiri{text-align:left}}
+html:not(.undg) .rupa.k0 img{object-fit:contain;background:#4a220b}
+@media(max-width:699px){html:not(.undg) body:has(.adm) nav h2{font-size:17px;white-space:nowrap}html:not(.undg) body:has(.adm) nav{padding:8px 10px}html:not(.undg) body:has(.adm) nav button{padding:6px 9px;font-size:12px}html:not(.undg) body:has(.adm) nav .logo{width:28px;margin-right:4px}}
+.daftar-akun{max-width:440px;margin:24px auto 0;padding:24px 20px;text-align:left}.daftar-akun label{display:block}html:not(.undg) .daftar-akun button{width:100%;margin:6px 0 10px}.daftar-akun .total{display:flex;justify-content:space-between;align-items:center}.daftar-akun .total b{font:700 30px "Cormorant Garamond",serif}
+html:not(.undg) .rupa.k3{background:#e9ddc4}html:not(.undg) .rupa.k4{background:#a9c77e}html:not(.undg) .rupa.k5{background:#7a1427}

@@ -1,0 +1,13 @@
+.adm [hidden]{display:none!important}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 0 16px;position:sticky;top:0;z-index:3;background:var(--a)}
+.tabs button{white-space:nowrap}
+.angka{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:14px;text-align:center}
+.angka b{display:block;font:700 44px "Cormorant Garamond",serif;color:var(--g)}
+.adm .box{margin-bottom:14px}
+.item{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;padding:14px 0;border-bottom:1px solid #e0bd7e44}
+.item small{display:block;opacity:.75}
+.item>div:last-child{display:flex;flex-wrap:wrap;gap:6px}
+.item input{width:150px;margin:0}
+.item button{padding:8px 14px}
+body:has(.adm) .petal{display:none}
+.tabs{flex-wrap:wrap}

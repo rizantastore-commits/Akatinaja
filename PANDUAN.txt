@@ -1,0 +1,7 @@
+1. Buat Google Sheet baru, buka Ekstensi > Apps Script, tempel isi Code.gs.
+2. Setelan proyek > Properti skrip > tambah ADMIN_PASS = kata sandi admin kamu.
+3. Deploy > Deployment baru > Aplikasi web. Jalankan sebagai: Saya. Akses: Siapa saja.
+4. Salin URL Web App ke const API di script.js, ganti juga const WA.
+5. Unggah semua file (index.html, css, js, gambar) ke hosting, sejajar tanpa folder. Code.gs tidak perlu diunggah.
+Login admin: username "admin" + ADMIN_PASS.
+Kalau sudah pernah deploy: tempel Code.gs baru, lalu Deploy > Kelola deployment > Edit > Versi baru, dan izinkan akses Drive. Unggah juga semua gambarnya.
